@@ -5,9 +5,9 @@
   {
    "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/asm/asm_policy.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "c5be986955f1bfd595d0a059688e68a9d28dcfc07dc464849476512aa9c2b05d",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "render": true,
    "note": "rendered in headless Chromium: the page host serves an incomplete TLS chain to a plain fetch"
@@ -15,9 +15,9 @@
   {
    "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/ltm/ltm_virtual.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "b52316d326649921e9e88eef1ec5ffd4fa29d41c6c18b1f41c59067ee68d23e8",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "render": true,
    "note": "rendered in headless Chromium: the page host serves an incomplete TLS chain to a plain fetch"
@@ -25,9 +25,9 @@
   {
    "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/security/security_firewall_policy.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "bd38ed1f02d2a0625d7e753b5518e2787133c9deb857e0fac8dff33b604e7cf0",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "render": true,
    "note": "rendered in headless Chromium: the page host serves an incomplete TLS chain to a plain fetch"
@@ -35,41 +35,41 @@
   {
    "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/refguide/declaration-purpose-function.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "ed6b9e89d06f23c8aee3d59f85444ceca92b3af9c5b604d1e926adad19fd849f",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/refguide/schemaref/Pool.schema.json.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "46b3de6e921c1103eb391bad9117edc1d13cad5e60171157d06fd68894a26a48",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/userguide/examples.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "3946ead951d6748b18c183be1f478324d70274a10a0523177a376408a4d7e216",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/userguide/faq.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "8101343834e51e7fed3397f88b7c35e7463f24519d8d3e146b98d19f84a2ecc0",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://my.f5.com/manage/s/article/K000134557",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "761674546d8ef129f8ce5e09d80c06f3eeac9b4a12c556360fdcd15ae40dbac2",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -77,9 +77,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K000140081",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "698ecb4fab54d5211ed5368f441f1bcc0c9768c6b3ec82990b65c74a4100dfcd",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -87,9 +87,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K00614306",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "7e223f3725b76fff132310d73448307e75d1187cb9dfb91ae9387e396ab8f567",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -97,9 +97,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K12878",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "74b0d1bb233dec314831f642c5266e5b7d0d55e22c718a882f1047fbaa7bf1cf",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -107,9 +107,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K13132",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "a09f07ae16c2093403e95242f5e0480e0e9d399a1c65bf2211ee4afb45b11047",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -117,9 +117,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K14783",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "96ac3c311720a7de98fb89d1ffab0fad002977383dfad43487ee9aed84562024",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -127,9 +127,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K14856",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "ba4855541242df8d9b5b885f9da869f3efb6c81c9c70712a1068aa3bfe00c018",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -137,9 +137,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K16008",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "0c776eca8c65c9dce9fcd12ec6ffcdac022fb77def4db103aadc628b1d4a4e69",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -147,9 +147,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K2200",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "44d7ad9a62d99e4fc6e2e88b04b2d54662db45eb343c66e7d64dae24dcfcde8a",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -157,9 +157,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K39522452",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "c7e5f5a3a6a787ca88eb09033db0b9096bef67880db4a94e6b179992c30b8717",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -167,9 +167,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K44841551",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "c7bbacb8ed9be20505f4de0857a076b9cfd8cc66a03f468cc6117e54097d5e32",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -177,9 +177,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K53851362",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "2731ff812c22b42d913e36b59960afaa15e5d158cac777795e4a04659df60130",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -187,9 +187,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K55559493",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "41eb798fdda86fadef9c0c37fe4c9f3dcfd1aa6e917de98eda47ed97dc7d592b",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -197,9 +197,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K6546",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "37e2c23a19a964a0df3af99cb540d6126a4275812933eaf383b2df4e76d238db",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -207,49 +207,49 @@
   {
    "url": "https://techdocs.f5.com/en-us/bigip-17-0-0/big-ip-local-traffic-manager-implementations/implementing-health-and-performance-monitoring.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "bd87ca5e4aa08cd40ada125441d1f9d3ce7fcc412b2fffc8f33799d1dd0e0860",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://techdocs.f5.com/en-us/bigip-17-5-0/big-ip-asm-implementations/changing-security-policy-settings.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "d57730bb32e8024fce9b3dbc9155d0bf03e563982246696489cecd16ba8f80e4",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-asm-implementations/configuring-security-policy-blocking.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "259c8a29cc09d3dd62132db8ee75c87c5bf69002ba9df52cc1a5f99225ab0ca0",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-asm-implementations/refining-security-policies-with-learning.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "8320060157423b5f47b5c811862c490de3aa718ad026f0e8bbf57505c0012544",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-system-essentials/archives.html",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "28ffb79f62a55e7cc30d5e753dafab7abd4d0fcd6e17f8e00859109ab6379fec",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0
   },
   {
    "url": "https://my.f5.com/manage/s/article/K9412",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "dd0a730c7c2edbf30ad81d814b01ea65737365b3e396fcecc44fcf3d7150e66e",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
@@ -257,9 +257,9 @@
   {
    "url": "https://my.f5.com/manage/s/article/K9502",
    "first_checked": "2026-12-03",
-   "sha256": null,
+   "sha256": "3f9a90b66ee65204bcf84ce91f3873b5eb8bab93d69e24ba89564a4868db8410",
    "fail_count": 0,
-   "last_seen": null,
+   "last_seen": "2026-12-03",
    "vol_runs": 0,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
