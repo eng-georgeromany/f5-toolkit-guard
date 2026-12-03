@@ -6,11 +6,11 @@ on:
         description: 'Close open [guard] false-positive issues first (one-off)'
         type: boolean
         default: false
-  # Weekly schedule: OFF at first push on purpose. Two quiet proof runs are made
-  # with workflow_dispatch (clean run, no changed pages, no issues opened), then
-  # the cron below is uncommented in one commit and left on.
-  # schedule:
-  #   - cron: '17 4 * * 1'
+  # Weekly schedule: enabled after two quiet manual runs on 2026-12-03
+  # (run 47061710817 baselines recorded, run 47062757097 compared clean:
+  # 28 pages, 0 changed, 0 failed, 0 issues).
+  schedule:
+    - cron: '17 4 * * 1'
 
 permissions:
   contents: write
