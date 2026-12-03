@@ -187,6 +187,20 @@ def main():
                     e["pending"] = h
                     print("change pending confirmation next run: %s" % url)
         except Exception as ex:
+            if "CERTIFICATE_VERIFY_FAILED" in str(ex):
+                # The page's own certificate chain is not trusted by this runner.
+                # That is a property of the page's hosting, not evidence that the
+                # page changed, so it is recorded as unwatchable with the reason
+                # instead of opening an issue every week.
+                e["unwatchable"] = True
+                e["sha256"] = None
+                e.pop("pending", None)
+                e["fail_count"] = 0
+                e["note"] = ("the TLS certificate chain of this page is not trusted from the runner "
+                             "(checked %s); not watched until the chain is fixed or the entry points "
+                             "at another page" % time.strftime("%Y-%m-%d"))
+                print("TLS chain unverifiable, marked unwatchable: %s" % url)
+                continue
             e["fail_count"] = e.get("fail_count", 0) + 1
             print("fetch failed (%s) %s: %s" % (e["fail_count"], url, ex))
             if e["fail_count"] >= 2:
