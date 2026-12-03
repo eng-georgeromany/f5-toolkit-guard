@@ -120,7 +120,7 @@
    "sha256": "96ac3c311720a7de98fb89d1ffab0fad002977383dfad43487ee9aed84562024",
    "fail_count": 0,
    "last_seen": "2026-12-03",
-   "vol_runs": 0,
+   "vol_runs": 1,
    "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
    "render": true
   },
