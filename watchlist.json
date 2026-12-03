@@ -1,0 +1,262 @@
+{
+ "watchlist_version": 1,
+ "note": "Public F5 documentation pages cited by the George-F5-toolkit site, plus the BIG-IP release matrix (K9412) and hotfix/point-release matrix (K9502) so a NEW F5 version or hotfix shows up as a page change. Server-rendered pages are read with a plain HTTP fetch; my.f5.com K-articles (render: true) are read with headless Chromium because they answer a plain fetch with a JavaScript shell. If a rendered page is still near-empty, the guard marks it unwatchable with the reason instead of reporting noise. Hashes are of the normalized page text recorded by the FIRST GitHub Actions run (never seeded from another network). A confirmed change opens one issue per URL; nothing else is touched.",
+ "entries": [
+  {
+   "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/asm/asm_policy.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/ltm/ltm_virtual.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/cli/tmsh-reference/latest/modules/security/security_firewall_policy.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/refguide/declaration-purpose-function.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/refguide/schemaref/Pool.schema.json.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/userguide/examples.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/userguide/faq.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K000134557",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K000140081",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K00614306",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K12878",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K13132",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K14783",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K14856",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K16008",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K2200",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K39522452",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K44841551",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K53851362",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K55559493",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K6546",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://techdocs.f5.com/en-us/bigip-17-0-0/big-ip-local-traffic-manager-implementations/implementing-health-and-performance-monitoring.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://techdocs.f5.com/en-us/bigip-17-5-0/big-ip-asm-implementations/changing-security-policy-settings.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-asm-implementations/configuring-security-policy-blocking.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-asm-implementations/refining-security-policies-with-learning.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://techdocs.f5.com/en-us/bigip-21-1-0/big-ip-system-essentials/archives.html",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K9412",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  },
+  {
+   "url": "https://my.f5.com/manage/s/article/K9502",
+   "first_checked": "2026-12-03",
+   "sha256": null,
+   "fail_count": 0,
+   "last_seen": null,
+   "vol_runs": 0,
+   "note": "JavaScript app shell: watched through headless Chromium (Playwright)",
+   "render": true
+  }
+ ]
+}
